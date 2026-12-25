@@ -1,0 +1,29 @@
+name: ReallyWorldClone
+version: 1.0.0
+main: ru.reallyworld.clone.ReallyWorldClone
+api-version: '1.21'
+author: LITVIN01
+description: Custom survival server systems inspired by ReallyWorld
+commands:
+  кантики:
+    description: Баланс донатной валюты
+    usage: /кантики [игрок]
+    aliases: [kantiki, kanti]
+  donshop:
+    description: Донат-магазин
+    usage: /donshop
+  rwadmin:
+    description: Административные команды плагина
+    usage: /rwadmin <give|take|set|rank> ...
+    permission: reallyworld.admin
+  rank:
+    description: Посмотреть свой ранг
+    usage: /rank
+  balance:
+    description: Посмотреть баланс
+    usage: /balance [игрок]
+    aliases: [bal]
+permissions:
+  reallyworld.admin:
+    description: Доступ к административным командам ReallyWorldClone
+    default: op
