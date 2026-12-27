@@ -1,29 +1,76 @@
-name: ReallyWorldClone
-version: 1.0.0
-main: ru.reallyworld.clone.ReallyWorldClone
+name: SkyForge
+version: '1.0'
+main: ru.skyforge.SkyForge
 api-version: '1.21'
-author: LITVIN01
-description: Custom survival server systems inspired by ReallyWorld
-commands:
-  кантики:
-    description: Баланс донатной валюты
-    usage: /кантики [игрок]
-    aliases: [kantiki, kanti]
-  donshop:
-    description: Донат-магазин
-    usage: /donshop
-  rwadmin:
-    description: Административные команды плагина
-    usage: /rwadmin <give|take|set|rank> ...
-    permission: reallyworld.admin
-  rank:
-    description: Посмотреть свой ранг
-    usage: /rank
-  balance:
-    description: Посмотреть баланс
-    usage: /balance [игрок]
-    aliases: [bal]
 permissions:
-  reallyworld.admin:
-    description: Доступ к административным командам ReallyWorldClone
-    default: op
+  skyforge.admin: { default: op }
+commands:
+  help: {}
+  spawn: {}
+  setspawn: {}
+  tpa: {}
+  tpaccept: {}
+  tpdeny: {}
+  sethome: {}
+  home: {}
+  rtp: {}
+  balance: {}
+  pay: {}
+  shop: {}
+  ah: {}
+  casino: {}
+  kit: {}
+  fly: {}
+  heal: {}
+  feed: {}
+  vanish: {}
+  rank: {}
+  items: {}
+  money: {}
+  npc: {}
+  donate: {}
+  kantik: {}
+  dshop: {}
+  bounty: {}
+  rgg: {}
+  rg: {}
+  setcase: {}
+  quest: {}
+  setnpc: {}
+  pvpzone: {}
+  clan: {}
+  sell: {}
+  setair: {}
+  setmaik: {}
+  setmayak: {}
+  grant: {}
+  lightning: {}
+  nick: {}
+  repair: {}
+  tptoggle: {}
+  near: {}
+  time: {}
+  ignore: {}
+  clear: {}
+  pravila: {}
+  mute: {}
+  unmute: {}
+  ban: {}
+  unban: {}
+  admin: {}
+  bet: {}
+  delcase: {}
+  givecase: {}
+  case: {}
+  delnpc: {}
+  setwarp: {}
+  delwarp: {}
+  warp: {}
+  warps: {}
+  settop: {}
+  deltop: {}
+  setmine: {}
+  setmani: {}
+  holo: {}
+  delholo: {}
+  delmine: {}
